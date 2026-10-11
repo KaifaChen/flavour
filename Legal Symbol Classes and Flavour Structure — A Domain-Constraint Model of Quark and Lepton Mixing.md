@@ -1,5 +1,7 @@
 # Legal Symbol Classes and Flavour Structure: A Domain-Constraint Model of Quark and Lepton Mixing
 
+Code and reproduction scripts: https://github.com/KaifaChen/flavour
+
 ---
 
 ## Reading Guide

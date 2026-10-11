@@ -741,7 +741,7 @@ The four functionals each take their place: H sets the phase, ΔS sets the enhan
 10. G. Altarelli, F. Feruglio, *Discrete flavor symmetries and models of neutrino mixing*, Rev. Mod. Phys. 82 (2010) 2701.
 11. Z.-z. Xing, *Flavor structures of charged fermions and massive neutrinos*, Phys. Rept. 854 (2020) 1.
 12. Chen, K. Constraints of Logical Space — Directionality, Determinacy, Consistency, Relationality. Zenodo, 2026. DOI: 10.5281/zenodo.23289406.
-13. Chen, K. Flavour algebraic relation family — pre-registration (v0.1) and locked records (v1.0/v1.1, full-precision adjudication). 2026-10-11. Workspace: this directory; scripts: `fermion_search/phaseQ43.py`, `phaseQ44.py`.
+13. Chen, K. Flavour algebraic relation family — pre-registration (v0.1) and locked records (v1.0/v1.1, full-precision adjudication). 2026-10-11. Unpublished.
 
 ---
 

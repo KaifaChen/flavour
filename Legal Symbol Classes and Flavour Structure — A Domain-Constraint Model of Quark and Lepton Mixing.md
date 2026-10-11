@@ -1,7 +1,5 @@
 # Legal Symbol Classes and Flavour Structure: A Domain-Constraint Model of Quark and Lepton Mixing
 
-Code and reproduction scripts: https://github.com/KaifaChen/flavour
-
 ---
 
 ## Reading Guide
@@ -729,3 +727,5 @@ The four functionals each take their place: H sets the phase, ΔS sets the enhan
 ---
 
 > AI-use statement: this paper was written with the assistance of Deepseek AI; all numerical values were produced by double runs of scripts with byte-identical output (including the atan2 convention correction of δ_CP and the Blahut–Arimoto audit of the channel capacities), and the external experimental data are cited from references [1][2]. The author has proofread the content and takes responsibility for its correctness and originality.
+
+Code and reproduction scripts: https://github.com/KaifaChen/flavour

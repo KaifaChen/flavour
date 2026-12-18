@@ -9,7 +9,7 @@ Reproducible scripts for
 Two generations of scripts live side by side:
 
 - **`v7/`** — current scripts (state of **2026-12-18**): they produce the numbers in the current manuscript (self-consistent locked point "B", NuFIT 6.0 IC19 inputs, 512-label scan, 13824 rescan, Section 6.8 recomputation).
-- **root level `phaseQ15.py` … `phaseQ33.py`, `phaseT1_ba_corrected.py`** — **v5.0 archive** (old inputs, old parameter point). They reproduce the v5.0 numbers only and are kept as a historical record. They do **not** reproduce the current numbers.
+- **`archive_v5/`** — **v5.0 archive** (`archive_v5/phaseQ15.py` … `archive_v5/phaseQ33.py`, `archive_v5/phaseT1_ba_corrected.py`). Old inputs, old parameter point; they reproduce the v5.0 numbers only and are kept as a historical record. They do **not** reproduce the current numbers.
 
 ## Requirements
 
@@ -54,35 +54,35 @@ Eight observables: $\chi^2_8=4.3424$, $P=0.8250$; largest deviation $1.15\sigma$
 
 ## Archive: v5.0 scripts (old inputs; historical)
 
-These are the scripts of the v5.0 record, left intact. Section numbers in the table below refer to the v5.0 manuscript; they do not describe the current one.
+These are the scripts of the v5.0 record, left intact (all paths below are relative to `archive_v5/`). Section numbers in the table below refer to the v5.0 manuscript; they do not describe the current one.
 
 | Script | What it computes | v5.0 reference |
 |---|---|---|
-| `phaseQ15.py` | δ_CP extraction-convention test (atan2 vs asin) | §2.5 |
-| `phaseQ16.py` | Eight-observable recomputation under the atan2 convention (old parameter point) | §4.1 |
-| `phaseQ17.py` | ±1 label-family δ spectrum (512 configurations → π conservation) | §6.4 |
-| `phaseQ18.py` | I-axis candidate relations, round 2 (R6–R11) — negative results | §6.7 |
-| `phaseQ19.py` | ρ fixed-point self-consistency test (T-F1/T-F2) | §6.5, §3.3 |
-| `phaseQ20.py` | Remaining-slot tests (w_L, θ_ν, w₂=8w₃) | §3.3 |
-| `phaseQ21.py` | θ_ν second-round candidates (C1–C5) | §3.3 |
-| `phaseQ22.py` | Width-slot final tests (W1–W4) | §3.4 |
-| `phaseQ23.py` | Last two-parameter triple test (T-P1/T-P2/T-P3) | §3.6 |
-| `phaseQ24.py` | Width combination derivation search — negative results | §6.2 |
-| `phaseQ25.py` | Discrete-structure rescan (27×512 = 13824 configurations), old inputs | §3.5 |
-| `phaseQ26.py` | Anchoring extremum test (T-A1/T-A2) | §6.6 |
-| `phaseQ27.py` | I extremum test (T-I4a/T-I4b) | §6.7 |
-| `phaseQ28.py` | I channel-convention test (T-I5a/b/c) | §6.7 |
-| `phaseQ29.py` | θ_L vs I(uniform)(CKM) test (v5.0 capacity framing) | §3.4, Eq. (12d) |
-| `phaseQ30.py` | Second channel equation, candidates S1/S2/S3 (capacity framing) | §3.4, Eq. (12e) |
-| `phaseQ31.py` | Derivation-precision audit: BA recomputation — **known bug** (missing Σ P ln P); corrected in `phaseT1_ba_corrected.py` | §3.4, §6.7 |
-| `phaseQ32.py` | Second channel equation, round 2 (left side is I(uniform), not capacity) | §3.4, Eq. (12e) |
-| `phaseQ33.py` | Mass-ratio combination search (division-of-labour theorem (ii) final test) | §6.2 |
-| `phaseT1_ba_corrected.py` | Corrected Blahut–Arimoto (adds Σ P ln P); reproduces old BA = I(uniform) and true capacities 0.9606/0.2974 | T1 registration |
+| `archive_v5/phaseQ15.py` | δ_CP extraction-convention test (atan2 vs asin) | §2.5 |
+| `archive_v5/phaseQ16.py` | Eight-observable recomputation under the atan2 convention (old parameter point) | §4.1 |
+| `archive_v5/phaseQ17.py` | ±1 label-family δ spectrum (512 configurations → π conservation) | §6.4 |
+| `archive_v5/phaseQ18.py` | I-axis candidate relations, round 2 (R6–R11) — negative results | §6.7 |
+| `archive_v5/phaseQ19.py` | ρ fixed-point self-consistency test (T-F1/T-F2) | §6.5, §3.3 |
+| `archive_v5/phaseQ20.py` | Remaining-slot tests (w_L, θ_ν, w₂=8w₃) | §3.3 |
+| `archive_v5/phaseQ21.py` | θ_ν second-round candidates (C1–C5) | §3.3 |
+| `archive_v5/phaseQ22.py` | Width-slot final tests (W1–W4) | §3.4 |
+| `archive_v5/phaseQ23.py` | Last two-parameter triple test (T-P1/T-P2/T-P3) | §3.6 |
+| `archive_v5/phaseQ24.py` | Width combination derivation search — negative results | §6.2 |
+| `archive_v5/phaseQ25.py` | Discrete-structure rescan (27×512 = 13824 configurations), old inputs | §3.5 |
+| `archive_v5/phaseQ26.py` | Anchoring extremum test (T-A1/T-A2) | §6.6 |
+| `archive_v5/phaseQ27.py` | I extremum test (T-I4a/T-I4b) | §6.7 |
+| `archive_v5/phaseQ28.py` | I channel-convention test (T-I5a/b/c) | §6.7 |
+| `archive_v5/phaseQ29.py` | θ_L vs I(uniform)(CKM) test (v5.0 capacity framing) | §3.4, Eq. (12d) |
+| `archive_v5/phaseQ30.py` | Second channel equation, candidates S1/S2/S3 (capacity framing) | §3.4, Eq. (12e) |
+| `archive_v5/phaseQ31.py` | Derivation-precision audit: BA recomputation — **known bug** (missing Σ P ln P); corrected in `archive_v5/phaseT1_ba_corrected.py` | §3.4, §6.7 |
+| `archive_v5/phaseQ32.py` | Second channel equation, round 2 (left side is I(uniform), not capacity) | §3.4, Eq. (12e) |
+| `archive_v5/phaseQ33.py` | Mass-ratio combination search (division-of-labour theorem (ii) final test) | §6.2 |
+| `archive_v5/phaseT1_ba_corrected.py` | Corrected Blahut–Arimoto (adds Σ P ln P); reproduces old BA = I(uniform) and true capacities 0.9606/0.2974 | T1 registration |
 
 ## Key conventions
 
-- **δ_CP is always extracted with `atan2` (full circle)**; the `arcsin` branch would read the π branch as the 0 branch (archive `phaseQ15.py` / `phaseQ16.py` document the correction).
-- **Channel capacity is always computed with the Blahut–Arimoto algorithm** in the archive (convergence provable; tolerance 1e-10/1e-12); `phaseT1_ba_corrected.py` supersedes the buggy `phaseQ31.py`.
+- **δ_CP is always extracted with `atan2` (full circle)**; the `arcsin` branch would read the π branch as the 0 branch (archive `archive_v5/phaseQ15.py` / `archive_v5/phaseQ16.py` document the correction).
+- **Channel capacity is always computed with the Blahut–Arimoto algorithm** in the archive (convergence provable; tolerance 1e-10/1e-12); `archive_v5/phaseT1_ba_corrected.py` supersedes the buggy `archive_v5/phaseQ31.py`.
 - **χ²_7** is the weighted sum of the seven items excluding δ_CP; **χ²_8** includes δ_CP.
 - Asymmetric experimental errors are averaged into a symmetric 1σ.
 - Negative-result scripts in the archive are kept for the honest record.
@@ -102,7 +102,7 @@ This repository is licensed under CC BY-NC-ND 4.0 (Attribution-NonCommercial-NoD
 - `v7/scan_13824.py`：13824 重扫：粗扫 4.3528；精扫最优 4.3102（w=(0.452790,0.057608)）；可接受族 4 个；锁定 B 点 4.3424；4/13824（z=3.62）。
 - `v7/inverse_closure.py`：§6.8 复算（旧“闭合检验”已撤回；候选 w 字面代入 χ²₇=664.7；五参数独立拟合两盆地 1.8575 / 1.8103）。
 
-根目录下 `phaseQ15.py`–`phaseQ33.py` 与 `phaseT1_ba_corrected.py` 是 **v5.0 旧输入的存档**，只复现 v5.0 的数，**不能**复现当前稿的数字（旧的 phaseQ16 用的是旧参数点与旧 OBS）。旧的 §4.2 变体 A–D/F 数值已从论文删除（生成脚本未存档、无法复算），本仓库也没有它们。
+`archive_v5/` 下的 `archive_v5/phaseQ15.py`–`archive_v5/phaseQ33.py` 与 `archive_v5/phaseT1_ba_corrected.py` 是 **v5.0 旧输入的存档**，只复现 v5.0 的数，**不能**复现当前稿的数字（旧的 phaseQ16 用的是旧参数点与旧 OBS）。旧的 §4.2 变体 A–D/F 数值已从论文删除（生成脚本未存档、无法复算），本仓库也没有它们。
 
 运行环境：`v7/` 仅需 NumPy；存档脚本需要 SciPy。运行方式：在仓库根目录 `python v7/selfconsistent.py` 等。
 
